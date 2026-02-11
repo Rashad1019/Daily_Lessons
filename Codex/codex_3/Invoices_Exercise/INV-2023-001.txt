@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2023-001
+DATE: May 14, 2023
+--------------------------------------------------
+VENDOR:
+Vertex Media
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Maintenance Tier 3             34      $75.00   $2,550.00
+--------------------------------------------------
+SUBTOTAL: $2,550.00
+TAX (8%): $204.00
+TOTAL DUE: $2,754.00
+
+STATUS: PAID
+--------------------------------------------------

@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2022-002
+DATE: February 20, 2022
+--------------------------------------------------
+VENDOR:
+Apex Solutions
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Cloud Storage (Annual)         36      $125.00   $4,500.00
+--------------------------------------------------
+SUBTOTAL: $4,500.00
+TAX (8%): $360.00
+TOTAL DUE: $4,860.00
+
+STATUS: PAID
+--------------------------------------------------

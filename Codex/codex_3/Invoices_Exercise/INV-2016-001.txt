@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2016-001
+DATE: January 20, 2016
+--------------------------------------------------
+VENDOR:
+Ironclad Security
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Custom Software Dev            35      $75.00   $2,625.00
+--------------------------------------------------
+SUBTOTAL: $2,625.00
+TAX (8%): $210.00
+TOTAL DUE: $2,835.00
+
+STATUS: PAID
+--------------------------------------------------

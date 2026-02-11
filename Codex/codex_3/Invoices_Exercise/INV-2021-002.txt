@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2021-002
+DATE: December 13, 2021
+--------------------------------------------------
+VENDOR:
+Ironclad Security
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Maintenance Tier 3             24      $500.00   $12,000.00
+--------------------------------------------------
+SUBTOTAL: $12,000.00
+TAX (8%): $960.00
+TOTAL DUE: $12,960.00
+
+STATUS: PAID
+--------------------------------------------------

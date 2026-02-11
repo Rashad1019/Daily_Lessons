@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2024-001
+DATE: December 05, 2024
+--------------------------------------------------
+VENDOR:
+Nebula Consulting
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Maintenance Tier 3             21      $75.00   $1,575.00
+--------------------------------------------------
+SUBTOTAL: $1,575.00
+TAX (8%): $126.00
+TOTAL DUE: $1,701.00
+
+STATUS: PAID
+--------------------------------------------------

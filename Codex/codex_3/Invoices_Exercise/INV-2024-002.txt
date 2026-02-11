@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2024-002
+DATE: June 08, 2024
+--------------------------------------------------
+VENDOR:
+Quantum Systems
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Custom Software Dev            13      $250.00   $3,250.00
+--------------------------------------------------
+SUBTOTAL: $3,250.00
+TAX (8%): $260.00
+TOTAL DUE: $3,510.00
+
+STATUS: PAID
+--------------------------------------------------

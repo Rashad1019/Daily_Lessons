@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2016-002
+DATE: April 27, 2016
+--------------------------------------------------
+VENDOR:
+Vertex Media
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Infrastructure Audit           6      $125.00   $750.00
+--------------------------------------------------
+SUBTOTAL: $750.00
+TAX (8%): $60.00
+TOTAL DUE: $810.00
+
+STATUS: PAID
+--------------------------------------------------

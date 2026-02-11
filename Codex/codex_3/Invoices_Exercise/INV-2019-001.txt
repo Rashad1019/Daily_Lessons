@@ -1,0 +1,21 @@
+--------------------------------------------------
+INVOICE: INV-2019-001
+DATE: December 21, 2019
+--------------------------------------------------
+VENDOR:
+Ironclad Security
+123 Enterprise Way, Tech City
+
+BILL TO:
+Rashad Ferguson
+Ferguson AI Enterprises
+--------------------------------------------------
+DESCRIPTION                      QTY     RATE      TOTAL
+Infrastructure Audit           3      $125.00   $375.00
+--------------------------------------------------
+SUBTOTAL: $375.00
+TAX (8%): $30.00
+TOTAL DUE: $405.00
+
+STATUS: PAID
+--------------------------------------------------

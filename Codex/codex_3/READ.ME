@@ -1,0 +1,28 @@
+# Steering Lab Workspace
+
+This folder is a hands-on lab for practicing **mid-turn steering** in AI workflows.
+
+## Purpose
+The lab demonstrates how to change an AI task while it is in progress, instead of waiting for a full run to finish and starting over.
+
+## What Is In This Folder
+- `Steering_Lab.MD`: The lab guide and core instructions.
+- `generate_invoices.py`: Script used to generate sample invoice files.
+- `Invoices_Exercise/`: Generated invoice text files (2016-2025).
+- `Invoices_Exercise_2023_2025.csv`: Filtered report generated from invoice data for 2023-2025.
+
+## Lab Flow (Based on `Steering_Lab.MD`)
+1. Generate a batch of invoice files to create a realistic working dataset.
+2. Ask the AI to scan and summarize data.
+3. Mid-task, change requirements (for example: limit years, change output format, switch from summaries to CSV).
+4. Produce final structured output for reporting.
+
+## Quick Start
+1. Activate the virtual environment:
+   - PowerShell: `./.venv/Scripts/Activate.ps1`
+2. Generate invoices (if needed):
+   - `python ./generate_invoices.py`
+3. Use AI prompts to extract and transform data as requirements evolve.
+
+## Learning Goal
+Practice iterative prompting where constraints and output formats change during execution, and still reach a clean final deliverable.
