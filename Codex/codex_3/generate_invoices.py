@@ -5,6 +5,7 @@ from datetime import date
 # Data for variety
 vendors = ["Apex Solutions", "Nebula Consulting", "Ironclad Security", "Vertex Media", "Quantum Systems"]
 services = ["Infrastructure Audit", "API Integration", "Cloud Storage (Annual)", "Custom Software Dev", "Maintenance Tier 3"]
+rates = [75, 125, 250, 500]
 
 # Create the directory if it doesn't exist
 folder = "Invoices_Exercise"
@@ -21,7 +22,7 @@ for year in range(2016, 2026):
         
         # Financials
         qty = random.randint(1, 40)
-        rate = random.choice([75, 125, 250, 500])
+        rate = random.choice(rates)
         subtotal = qty * rate
         tax = round(subtotal * 0.08, 2)
         total = subtotal + tax
